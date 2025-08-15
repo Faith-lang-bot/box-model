@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Part 1: Button Transition */
+.fancy-btn {
+  background: #007acc;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1em;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.fancy-btn:hover {
+  background: #005fa3;
+  transform: scale(1.1);
+}
+
+/* Part 3: Box Animation */
+.box {
+  width: 100px;
+  height: 100px;
+  margin: 20px auto;
+  background-color: coral;
+  transition: transform 1s ease;
+}
+
+.spin {
+  animation: spin 1s linear;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Part 3: Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.5);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.5s ease;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.modal.show {
+  display: flex;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Calculator styling */
+.calc input {
+  margin: 5px;
+  padding: 5px;
+  width: 100px;
+}
