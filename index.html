@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Interactive Web Page</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<h1>Interactive Web Page Assignment</h1>
+
+<button id="modeToggle">Toggle Light/Dark Mode</button>
+
+<div>
+  <button id="counterBtn">Click me!</button>
+  <p>Clicks: <span id="clickCount">0</span></p>
+</div>
+
+<section>
+  <h2>FAQ</h2>
+  <div class="faq-item">
+    <button class="faq-question">What is JavaScript?</button>
+    <p class="faq-answer" style="display:none;">
+      JavaScript is a programming language used to create interactive effects on web pages.
+    </p>
+  </div>
+  <div class="faq-item">
+    <button class="faq-question">What is DOM?</button>
+    <p class="faq-answer" style="display:none;">
+      DOM stands for Document Object Model and it represents the page so scripts can change the document structure, style, and content.
+    </p>
+  </div>
+</section>
+
+<form id="myForm" novalidate>
+  <h2>Sign Up</h2>
+  
+  <label>
+    Name: <input type="text" id="name" name="name" />
+    <span class="error" id="nameError"></span>
+  </label><br/>
+
+  <label>
+    Email: <input type="email" id="email" name="email" />
+    <span class="error" id="emailError"></span>
+  </label><br/>
+
+  <label>
+    Password: <input type="password" id="password" name="password" />
+    <span class="error" id="passwordError"></span>
+  </label><br/>
+
+  <button type="submit">Submit</button>
+  <p id="formSuccess" style="color:green;"></p>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
